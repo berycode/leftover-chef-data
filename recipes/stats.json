@@ -1,0 +1,15 @@
+{
+  "target": 50000,
+  "recipes": 50000,
+  "quickUnder15Minutes": 42617,
+  "minutesMin": 1,
+  "minutesMax": 20,
+  "shards": 10,
+  "shardSize": 5000,
+  "uniqueIngredientNames": 9320,
+  "source": {
+    "name": "Food.com recipe dataset",
+    "mirror": "https://huggingface.co/datasets/jojogo9/Food_Recipes",
+    "license": "No explicit licence on mirror; Food.com user-submitted content. Prototype only until licence review."
+  }
+}

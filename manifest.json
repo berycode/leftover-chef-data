@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.1.0",
+  "generatedAt": "2027-01-01T00:04:57Z",
+  "counts": {
+    "foods": 118721,
+    "foodsWithBarcodes": 80804,
+    "foodsWithAliases": 84772,
+    "totalBarcodes": 109481,
+    "recipes": 50000,
+    "quickRecipesUnder15Minutes": 42617,
+    "recipeShards": 10
+  },
+  "pack": {
+    "name": "leftover-chef-data-v0.1.0.zip",
+    "path": "dist/leftover-chef-data-v0.1.0.zip",
+    "bytes": 16580058,
+    "sha256": "3344d1f199c7a4ee8f829e5e2470d30babff3bdb14039a1b6d5eac00f66d8f19"
+  },
+  "files": [
+    {
+      "path": "catalog/foods.jsonl",
+      "bytes": 23042916,
+      "sha256": "7c5b25958b058d9f75a2bf637c3119cd2e632ae2b8d29cf4f2de2eb9d13aaa22",
+      "rows": 118721
+    },
+    {
+      "path": "catalog/stats.json",
+      "bytes": 891,
+      "sha256": "504c183abf32fb71f7d2b10e4096d9c13432423d5fec85c32320ad9c83de3b90",
+      "rows": null
+    },
+    {
+      "path": "recipes/stats.json",
+      "bytes": 429,
+      "sha256": "e244b78a2ccecb4eb74865378304f686b4516ef75e8b110c39e8dd5e4ec28574",
+      "rows": null
+    },
+    {
+      "path": "recipes/foodcom-0001.jsonl",
+      "bytes": 6266022,
+      "sha256": "6ca351f90b9ea4b4909ee92ef090a37279a106fe506c52faa1ff5c88cc1e6af3",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0002.jsonl",
+      "bytes": 4946370,
+      "sha256": "e2e002997342a5c5f19c145edeebde54b9449d2b62d02f699bf0c3803b25973c",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0003.jsonl",
+      "bytes": 4480710,
+      "sha256": "bde906f5d103096b6b7df896bdbd7da0c82d23e2b8c1b0699dfc171cea13a84e",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0004.jsonl",
+      "bytes": 4221631,
+      "sha256": "39286364bf385ba0826e438f2baa67bf1b55761c5482b8676b51ebb3f57aa11f",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0005.jsonl",
+      "bytes": 3886551,
+      "sha256": "3251586dce9f302b14ef6472bc9e6a1cc0696e85b516486d6fc8d8906f4f747f",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0006.jsonl",
+      "bytes": 3695764,
+      "sha256": "10f35c96a2a18d9e88ef5fa9e6b3b643c9223ee059d5e22b7ff875aa9b723903",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0007.jsonl",
+      "bytes": 3481327,
+      "sha256": "b1535555e32034dc42c01d5ce08d9660f15bfd4af0bb45ee23c21a267d2e971a",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0008.jsonl",
+      "bytes": 3154730,
+      "sha256": "a5206fef8d60f5b60f409c3aff4bf0b17224d83b07b1dffbd7067cf03b6dbbeb",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0009.jsonl",
+      "bytes": 4998808,
+      "sha256": "7efcd5d7503bd270d168d3fa33622b25ecb02672dd9bb9e1e89ee06ad0de2043",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/foodcom-0010.jsonl",
+      "bytes": 5586186,
+      "sha256": "052147a73c82ce386d90f722bacf6f3ff1af63306cea7830a925f69e7cce9614",
+      "rows": 5000
+    },
+    {
+      "path": "recipes/ingredient-terms.txt",
+      "bytes": 173486,
+      "sha256": "de86fb09b7060d5936f02bc3f9faf4fc660b961dd7447a8ec902a878dde45467",
+      "rows": 9320
+    }
+  ],
+  "licenses": {
+    "wikidata": {
+      "license": "CC0 1.0",
+      "url": "https://query.wikidata.org/"
+    },
+    "foodon": {
+      "license": "CC BY 4.0",
+      "url": "https://foodontology.github.io/foodon/"
+    },
+    "openfoodfacts": {
+      "license": "ODbL 1.0",
+      "url": "https://world.openfoodfacts.org/"
+    }
+  },
+  "recipeSource": {
+    "name": "Food.com recipe dataset",
+    "mirror": "https://huggingface.co/datasets/jojogo9/Food_Recipes",
+    "license": "No explicit licence on mirror; Food.com user-submitted content. Prototype only until licence review."
+  }
+}

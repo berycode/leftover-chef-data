@@ -1,0 +1,10 @@
+# Raw downloads and caches are never committed.
+sources/
+
+# Release packs are published as GitHub Release assets, not committed.
+dist/
+
+# Local Python caches.
+__pycache__/
+*.pyc
+*.tmp

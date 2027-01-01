@@ -1,0 +1,43 @@
+{
+  "target": 100000,
+  "foods": 118721,
+  "byCategory": {
+    "packaged": 79663,
+    "ingredient": 24770,
+    "beverage": 5735,
+    "dish": 5650,
+    "food": 2554,
+    "condiment": 252,
+    "spice": 97
+  },
+  "bySource": {
+    "openfoodfacts": 79663,
+    "foodon": 22723,
+    "wikidata": 16335
+  },
+  "withAliases": 84772,
+  "withBarcodes": 80804,
+  "totalBarcodes": 109481,
+  "rawRows": {
+    "wikidata_rows": 38566,
+    "wikidata_hi_aliases": 3151,
+    "foodon_rows": 23041,
+    "off_india_rows": 458,
+    "off_global_rows": 119968
+  },
+  "bytes": 23042916,
+  "sources": {
+    "wikidata": {
+      "license": "CC0 1.0",
+      "url": "https://query.wikidata.org/"
+    },
+    "foodon": {
+      "license": "CC BY 4.0",
+      "url": "https://foodontology.github.io/foodon/"
+    },
+    "openfoodfacts": {
+      "license": "ODbL 1.0",
+      "url": "https://world.openfoodfacts.org/"
+    }
+  }
+}
